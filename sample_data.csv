@@ -1,0 +1,11 @@
+id,parentId,name,positionName,functionalTeam,location,department,description,imageUrl,trainings
+1,,John Smith,CEO,Executive Leadership,Head Office,Executive,Oversees all company operations,https://randomuser.me/api/portraits/men/1.jpg,"[{""name"": ""Executive Leadership Program"", ""date"": ""2024-01""}, {""name"": ""Strategic Planning"", ""date"": ""2023-06""}]"
+2,1,Sarah Johnson,COO,Operations,Head Office,Operations,Manages daily operations,https://randomuser.me/api/portraits/women/2.jpg,"[{""name"": ""Operations Management"", ""date"": ""2024-02""}, {""name"": ""Process Optimization"", ""date"": ""2023-09""}]"
+3,1,Michael Chen,CTO,Technology,Head Office,Technology,Leads technology initiatives,https://randomuser.me/api/portraits/men/3.jpg,"[{""name"": ""Cloud Architecture"", ""date"": ""2024-01""}, {""name"": ""Cybersecurity Fundamentals"", ""date"": ""2023-11""}]"
+4,2,Emily Davis,Operations Manager,Operations,Branch A,Operations,Manages branch operations,https://randomuser.me/api/portraits/women/4.jpg,"[{""name"": ""Team Management"", ""date"": ""2023-08""}]"
+5,3,David Wilson,Software Engineer,Development,Head Office,Technology,Full stack developer,https://randomuser.me/api/portraits/men/5.jpg,"[{""name"": ""React Advanced"", ""date"": ""2024-01""}, {""name"": ""Node.js Certification"", ""date"": ""2023-05""}]"
+6,3,Lisa Brown,UI/UX Designer,Design,Head Office,Technology,Designs user interfaces,https://randomuser.me/api/portraits/women/6.jpg,"[{""name"": ""UX Design Principles"", ""date"": ""2023-12""}]"
+7,4,James Taylor,Team Lead,Operations,Branch A,Operations,Leads operations team,https://randomuser.me/api/portraits/men/7.jpg,"[{""name"": ""Leadership Skills"", ""date"": ""2023-10""}]"
+8,4,Anna Martinez,Coordinator,Operations,Branch A,Operations,Coordinates daily tasks,https://randomuser.me/api/portraits/women/8.jpg,"[{""name"": ""Project Coordination"", ""date"": ""2023-07""}]"
+9,5,Robert Lee,Junior Developer,Development,Head Office,Technology,Frontend developer,https://randomuser.me/api/portraits/men/9.jpg,"[{""name"": ""JavaScript Fundamentals"", ""date"": ""2024-02""}]"
+10,5,Jessica White,Junior Developer,Development,Head Office,Technology,Backend developer,https://randomuser.me/api/portraits/women/10.jpg,"[{""name"": ""Python Basics"", ""date"": ""2024-01""}, {""name"": ""Database Management"", ""date"": ""2023-11""}]"
